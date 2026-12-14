@@ -6,11 +6,11 @@ news_sites:
       article_body: '.field-name-body'
       article_title: '.pane-content h1'
   elpais:
-    url: https:://elpais.com
+    url: https://elpais.com/
     queries:
-      homepage_article_links: ''
-      article_body: ''
-      article_title: ''
+      homepage_article_links: '.c_t a'
+      article_body: '.a_c'
+      article_title: 'h1.a_t'
   elcomercio:
     url: https://elcomercio.pe/
     queries:

@@ -38,9 +38,9 @@ config.yaml ──► HomePage (requests + BeautifulSoup)
 | `elcomercio` | elcomercio.pe (Peru) | Yes |
 | `elcorreo` | diariocorreo.pe (Peru) | Yes |
 | `eluniversal` | eluniversal.com.mx (Mexico) | Yes |
-| `elpais` | elpais.com | No (placeholder with empty selectors) |
+| `elpais` | elpais.com (Spain) | Yes |
 
-The selectors were written in 2020. The sites' HTML has probably changed since then, so you may need to update the selectors in `config.yaml`.
+The `elpais` selectors were checked against the live site in December 2026. The others were written in 2020; those sites' HTML has probably changed since then, so you may need to update their selectors in `config.yaml`.
 
 ## Tech stack
 

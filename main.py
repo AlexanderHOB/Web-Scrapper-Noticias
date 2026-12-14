@@ -28,6 +28,9 @@ def _news_scraper(news_site_uid):
             print(article.title)
     _save_articles(news_site_uid,articles)
 def _save_articles(news_site_uid,articles):
+    if not articles:
+        logger.warning('No articles were fetched for {}. Nothing to save.'.format(news_site_uid))
+        return
     now = datetime.datetime.now().strftime('%Y_%m_%d')
     out_file_name = '{new_site_uid}_{datetime}_articles.csv'.format(
         new_site_uid=news_site_uid,
